@@ -1,0 +1,17 @@
+# Created using wingetcreate 1.28.1.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
+
+PackageIdentifier: FleXIT01.Festplatten-Toolkit
+PackageVersion: 2.14.1
+InstallerType: portable
+Commands:
+- fpt
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/FleXIT01/Festplatten/releases/download/v2.14.1/fpt-windows-amd64.exe
+  InstallerSha256: 26CBF9CD0A1F386771455B5AEC580D8471843714DE2F2F6B0364F4CB8539E5EE
+- Architecture: arm64
+  InstallerUrl: https://github.com/FleXIT01/Festplatten/releases/download/v2.14.1/fpt-windows-arm64.exe
+  InstallerSha256: 37D483E4940236AD00141B9BE7C7E65010DFF3A147AF6BE17C4CB185F170DE44
+ManifestType: installer
+ManifestVersion: 1.9.0
